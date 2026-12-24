@@ -679,8 +679,8 @@ git commit -m "fix: compute JSX source locations at load time so SSR and client 
 
 ```bash
 npm run build
-cd <cashdoc-webview 워크트리>
-pnpm --filter @cashdoc/astro add -D file:/Users/jungjun/Documents/work/astro-inspector
+cd <소비 레포>
+pnpm --filter <앱 패키지> add -D file:<astro-inspector 경로>
 ```
 
 `file:` 은 심볼릭 링크로 걸리므로 `dist/` 는 항상 최신이다. 다만 **integration 은 `astro dev` 기동 시 한 번만 평가된다.** 아래 확인 전에 dev 서버를 반드시 재시작한다.
